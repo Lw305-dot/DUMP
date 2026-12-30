@@ -5,8 +5,8 @@ from PIL import Image as PILImage
 import io
 
 # --- CONFIG ---
-EXCEL_PATH = Path("/workspaces/DUMP/Copy EMPLOYEE PROFILE 2026.xlsx") 
-OUTPUT_DIR = Path("Generated_Photos1")        
+EXCEL_PATH = Path("/workspaces/DUMP/EMPLOYEE PROFILE 2026.xlsx") 
+OUTPUT_DIR = Path("Generated_Photos2")        
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Columns (1-based). Your structure: photos in B:F or R:V; IDs in J or Z
